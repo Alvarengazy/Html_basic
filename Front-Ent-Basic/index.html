@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minha Primeira Página</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Minha Primeira Página</h1>
+
+      <nav>
+        <a href="#aprendendo">Aprendendo</a>
+        <a href="#aprendidos">Aprendidos</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#links">Links</a>
+        <a href="#formulario">Formulário</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="aprendendo">
+        <h2 class="subtitulo">Atualmente aprendendo: HTML</h2>
+        <p>Estou aprendendo desenvolvimento Front-end.</p>
+      </section>
+
+      <section id="aprendidos">
+        <h2 class="subtitulo">Últimos aprendizados</h2>
+
+        <ul>
+          <li>
+            <img src="imagens/226777.png" alt="" width="24" height="24" />
+            Java
+          </li>
+
+          <li>
+            <img
+              src="imagens/Postgresql_elephant.svg.webp"
+              alt=""
+              width="24"
+              height="24"
+            />
+            SQL
+          </li>
+
+          <li>
+            <img
+              src="imagens/0bedd1a3-09b4-4bb0-b918-9e25e474e26f.png"
+              alt=""
+              width="24"
+              height="24"
+            />
+            Spring Boot
+          </li>
+        </ul>
+      </section>
+
+      <section id="tecnologias">
+        <h2 class="subtitulo">Tecnologias estudadas</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Tecnologia</th>
+              <th scope="col">Categoria</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Java</td>
+              <td>Linguagem de programação</td>
+            </tr>
+
+            <tr>
+              <td>SQL</td>
+              <td>Linguagem de consulta</td>
+            </tr>
+
+            <tr>
+              <td>Spring Boot</td>
+              <td>Framework Java</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="links">
+        <h2 class="subtitulo">Links usados para estudar</h2>
+
+        <a
+          href="https://www.w3schools.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          W3Schools
+        </a>
+      </section>
+
+      <section id="formulario">
+        <h2>Entre em contato</h2>
+
+        <form>
+          <label for="nome">Nome:</label>
+          <input type="text" name="nome" id="nome" required />
+
+          <label for="email">E-mail:</label>
+          <input type="email" name="email" id="email" required />
+
+          <label for="mensagem">Mensagem:</label>
+          <textarea name="mensagem" id="mensagem"></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Feito com ☕, curiosidade e consistência.</p>
+    </footer>
+  </body>
+</html>
